@@ -23,5 +23,7 @@ maim
 |`Doc`|기능 변경 없고 문서화만 변경|
 
 
+<img width="1240" alt="image" src="https://user-images.githubusercontent.com/84452145/199169229-7c86e453-a438-4f98-8046-e5ff0a34eb3f.png">
 
+여기서 휴지통
 
